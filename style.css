@@ -1,0 +1,450 @@
+
+/* General page styling */
+body {
+    background-color: #151a16;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Logo */
+.logo, .navbar-brand {
+    color: white;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.logo span, .navbar-brand span {
+    color: #b5f36b;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #1b231e;
+    min-height: 100vh;
+    padding: 30px 20px;
+    border-right: 1px solid #303b33;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 16.666667%;
+}
+
+.menu-title {
+    color: #929d94;
+    font-size: 12px;
+    margin-top: 55px;
+    margin-bottom: 15px;
+}
+
+.sidebar .nav-link {
+    color: #929d94;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #303b33;
+    color: #b5f36b;
+}
+
+.sidebar .nav-link i {
+    margin-right: 10px;
+}
+
+/* Sidebar user */
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+}
+
+.user-circle {
+    background-color: #b5f36b;
+    color: #151a16;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.sidebar-user strong {
+    font-size: 13px;
+}
+
+.sidebar-user p {
+    color: #929d94;
+    font-size: 11px;
+    margin: 3px 0;
+}
+
+/* Main content */
+.main-content {
+    margin-left: 16.666667%;
+    padding: 40px 50px;
+}
+
+.page-heading {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.small-heading {
+    color: #b5f36b;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.page-heading h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #929d94;
+}
+
+.active-status {
+    color: #b5f36b;
+    font-size: 12px;
+    background-color: #222c25;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+/* Settings cards */
+.settings-card {
+    background-color: #1b231e;
+    border: 1px solid #303b33;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 22px;
+}
+
+.settings-card h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.settings-card h3 {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-heading p {
+    color: #929d94;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+.section-icon {
+    color: #b5f36b;
+    background-color: #303b33;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+/* Profile information */
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #222c25;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.profile-circle {
+    width: 50px;
+    height: 50px;
+    background-color: #b5f36b;
+    color: #151a16;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.profile-info h3 {
+    margin: 0;
+}
+
+.profile-info p {
+    color: #929d94;
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+/* Form styling */
+.form-label {
+    color: #cbd3cc;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.form-control, .form-select {
+    background-color: #151a16;
+    color: white;
+    border: 1px solid #303b33;
+    padding: 11px;
+    border-radius: 7px;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #151a16;
+    color: white;
+    border-color: #b5f36b;
+    box-shadow: 0 0 0 0.2rem rgba(181, 243, 107, 0.15);
+}
+
+.form-select option {
+    background-color: #1b231e;
+    color: white;
+}
+
+/* Membership section */
+.membership-box {
+    background-color: #263529;
+    border: 1px solid #536b46;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.membership-label {
+    color: #b5f36b;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.membership-box h3 {
+    margin-bottom: 5px;
+}
+
+.membership-box p {
+    color: #929d94;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+.price {
+    text-align: right;
+}
+
+.price h3 {
+    font-size: 23px;
+}
+
+.detail-label {
+    color: #929d94;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+/* Workout tip */
+.tip-box {
+    background-color: #263529;
+    padding: 13px;
+    border-radius: 8px;
+    color: #cbd3cc;
+    font-size: 12px;
+}
+
+.tip-box i {
+    color: #b5f36b;
+    margin-right: 8px;
+}
+
+/* Notification and security rows */
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    border-bottom: 1px solid #303b33;
+    gap: 15px;
+}
+
+.setting-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.setting-row h3 {
+    margin-bottom: 5px;
+}
+
+.setting-row p {
+    color: #929d94;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+/* Switches */
+.form-check-input {
+    width: 42px !important;
+    height: 22px;
+    background-color: #929d94;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: #b5f36b;
+    border-color: #b5f36b;
+}
+
+/* Buttons */
+.btn-outline-success {
+    color: #b5f36b;
+    border-color: #b5f36b;
+    font-size: 12px;
+}
+
+.btn-outline-success:hover {
+    background-color: #b5f36b;
+    border-color: #b5f36b;
+    color: #151a16;
+}
+
+.save-button {
+    background-color: #b5f36b;
+    color: #151a16;
+    border: none;
+    padding: 10px 18px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.save-button:hover {
+    background-color: #c9ff8a;
+    color: #151a16;
+}
+
+.btn-outline-secondary {
+    font-size: 13px;
+}
+
+/* Save buttons */
+.save-section {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #303b33;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer p {
+    color: #929d94;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* Modals */
+.modal-content {
+    background-color: #1b231e;
+    color: white;
+    border: 1px solid #303b33;
+}
+
+.modal-header, .modal-footer {
+    border-color: #303b33;
+}
+
+.modal-body {
+    font-size: 14px;
+    color: #cbd3cc;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* Mobile menu */
+.mobile-menu {
+    background-color: #1b231e;
+    color: white;
+}
+
+.mobile-menu .nav-link {
+    color: #929d94;
+    padding: 12px;
+}
+
+.mobile-menu .nav-link:hover {
+    color: #b5f36b;
+}
+
+.menu-button {
+    color: white;
+}
+
+/* Smaller screens */
+@media (max-width: 991px) {
+    .main-content {
+        margin-left: 0;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 575px) {
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+
+    .settings-card {
+        padding: 18px;
+    }
+
+    .membership-box {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .price {
+        text-align: left;
+    }
+
+    .setting-row {
+        gap: 10px;
+    }
+
+    .save-section {
+        justify-content: space-between;
+    }
+}
