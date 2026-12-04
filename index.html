@@ -1,10 +1,9 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Iron House - Settings</title>
 
     <!-- Bootstrap CSS -->
@@ -14,16 +13,14 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <!-- My CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
     <!-- Mobile Navigation -->
-    <nav class="navbar navbar-dark d-lg-none">
+    <nav class="navbar d-lg-none">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">IRON<span>HOUSE.</span></a>
-
             <button class="btn menu-button" type="button"
                 data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"
                 aria-label="Open menu">
@@ -36,8 +33,7 @@
     <div class="offcanvas offcanvas-start mobile-menu" id="mobileMenu">
         <div class="offcanvas-header">
             <h5 class="navbar-brand">IRON<span>HOUSE.</span></h5>
-            <button type="button" class="btn-close btn-close-white"
-                data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
 
         <div class="offcanvas-body">
@@ -53,8 +49,7 @@
         <div class="row">
 
             <!-- Sidebar -->
-            <div class="col-lg-2 sidebar d-none d-lg-block">
-
+            <aside class="col-lg-2 sidebar d-none d-lg-block">
                 <h3 class="logo">IRON<span>HOUSE.</span></h3>
 
                 <p class="menu-title">MENU</p>
@@ -81,29 +76,40 @@
 
                 <!-- User Information -->
                 <div class="sidebar-user">
+                    <div class="user-avatar">LP</div>
                     <div>
                         <strong>Lauren Pratt</strong>
                         <p>Premium Member</p>
                     </div>
                 </div>
-
-            </div>
+            </aside>
 
             <!-- Main Content -->
-            <div class="col-lg-10 main-content">
+            <main class="col-lg-10 main-content">
 
                 <!-- Page Heading -->
                 <div class="page-heading">
-                    <p class="small-heading">ACCOUNT / SETTINGS</p>
-                    <h1>Settings</h1>
-                    <p>Manage your account and customize your gym experience.</p>
-                    <span class="active-status">● Membership Active</span>
+                    <div>
+                        <p class="small-heading">ACCOUNT / SETTINGS</p>
+                        <h1>Settings</h1>
+                        <p>Manage your account and customize your gym experience.</p>
+                        <span class="active-status">
+                            <span class="status-dot"></span> Membership Active
+                        </span>
+                    </div>
+
+                    <!-- Light and Dark Mode Button -->
+                    <button type="button" class="theme-toggle" id="themeToggle"
+                        aria-label="Switch to dark mode" title="Switch to dark mode">
+                        <i class="bi bi-moon-stars" id="themeIcon"></i>
+                        <span id="themeText">Dark mode</span>
+                    </button>
                 </div>
 
                 <form id="settingsForm">
 
                     <!-- Personal Information -->
-
+                    <section class="settings-card" id="profile">
                         <div class="section-heading">
                             <i class="bi bi-person section-icon"></i>
                             <div>
@@ -121,7 +127,6 @@
                         </div>
 
                         <div class="row">
-
                             <div class="col-md-6 mb-3">
                                 <label for="firstName" class="form-label">First Name</label>
                                 <input type="text" class="form-control"
@@ -145,12 +150,11 @@
                                 <input type="tel" class="form-control"
                                     id="phone" value="(555) 123-4567">
                             </div>
-
                         </div>
                     </section>
 
                     <!-- Membership -->
-
+                    <section class="settings-card" id="membership">
                         <div class="section-heading">
                             <i class="bi bi-credit-card section-icon"></i>
                             <div>
@@ -173,7 +177,6 @@
                         </div>
 
                         <div class="row mt-3">
-
                             <div class="col-md-6">
                                 <p class="detail-label">Next Billing Date</p>
                                 <p>January 15, 2027</p>
@@ -183,17 +186,16 @@
                                 <p class="detail-label">Payment Method</p>
                                 <p>Visa ending in 4242</p>
                             </div>
-
                         </div>
 
-                        <button type="button" class="btn btn-outline-success"
+                        <button type="button" class="btn btn-outline-accent"
                             data-bs-toggle="modal" data-bs-target="#membershipModal">
                             Manage Membership
                         </button>
-
                     </section>
 
                     <!-- Workout Preferences -->
+                    <section class="settings-card" id="workouts">
                         <div class="section-heading">
                             <i class="bi bi-activity section-icon"></i>
                             <div>
@@ -214,7 +216,6 @@
                         </div>
 
                         <div class="row">
-
                             <div class="col-md-6 mb-3">
                                 <label for="experience" class="form-label">Experience Level</label>
                                 <select class="form-select" id="experience">
@@ -233,17 +234,16 @@
                                     <option>Evening</option>
                                 </select>
                             </div>
-
                         </div>
 
                         <div class="tip-box">
                             <i class="bi bi-lightbulb"></i>
                             Your preferences help us recommend workouts for your goals.
                         </div>
-
                     </section>
 
                     <!-- Notifications -->
+                    <section class="settings-card" id="notifications">
                         <div class="section-heading">
                             <i class="bi bi-bell section-icon"></i>
                             <div>
@@ -296,10 +296,10 @@
                                 </label>
                             </div>
                         </div>
-
                     </section>
 
                     <!-- Security -->
+                    <section class="settings-card" id="security">
                         <div class="section-heading">
                             <i class="bi bi-shield-lock section-icon"></i>
                             <div>
@@ -314,7 +314,7 @@
                                 <p>Keep your account secure.</p>
                             </div>
 
-                            <button type="button" class="btn btn-outline-success"
+                            <button type="button" class="btn btn-outline-accent"
                                 data-bs-toggle="modal" data-bs-target="#passwordModal">
                                 Change Password
                             </button>
@@ -334,12 +334,10 @@
                                 </label>
                             </div>
                         </div>
-
                     </section>
 
                     <!-- Save and Reset Buttons -->
                     <div class="save-section">
-
                         <button type="reset" class="btn btn-outline-secondary">
                             Reset
                         </button>
@@ -347,27 +345,22 @@
                         <button type="submit" class="btn save-button">
                             <i class="bi bi-check2"></i> Save Changes
                         </button>
-
                     </div>
-
                 </form>
 
                 <!-- Footer -->
                 <footer>
                     <p>© 2026 IRON HOUSE FITNESS. KEEP PUSHING FORWARD.</p>
                 </footer>
-
-            </div>
+            </main>
         </div>
     </div>
 
     <!-- Membership Modal -->
     <div class="modal fade" id="membershipModal" tabindex="-1"
         aria-labelledby="membershipModalLabel" aria-hidden="true">
-
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
-
                 <div class="modal-header">
                     <h5 class="modal-title" id="membershipModalLabel">
                         Manage Membership
@@ -385,7 +378,6 @@
                     <button type="button" class="btn save-button"
                         data-bs-dismiss="modal">Close</button>
                 </div>
-
             </div>
         </div>
     </div>
@@ -393,10 +385,8 @@
     <!-- Password Modal -->
     <div class="modal fade" id="passwordModal" tabindex="-1"
         aria-labelledby="passwordModalLabel" aria-hidden="true">
-
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
-
                 <div class="modal-header">
                     <h5 class="modal-title" id="passwordModalLabel">
                         Change Password
@@ -420,7 +410,6 @@
                     <button type="button" class="btn save-button"
                         data-bs-dismiss="modal">Done</button>
                 </div>
-
             </div>
         </div>
     </div>
@@ -429,7 +418,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- My JavaScript -->
-    <script src="js/script.js"></script>
-
+    <script src="script.js"></script>
 </body>
 </html>
